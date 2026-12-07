@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modelo 3D | Alvo Print 3D</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="/favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="wrap header-in">
+      <a href="/" class="brand"><img src="/brand/icon-dark.png" alt="" width="56" height="34" /><span><b>ALVO <em>PRINT</em></b><small>IMPRESSÃO 3D</small></span></a>
+      <a class="btn btn-primary" href="/#criar">Criar outra peça</a>
+    </div>
+  </header>
+  <main class="wrap page">
+    <p class="tag" id="ref">Modelo 3D</p>
+    <h1>Visualização do modelo 3D</h1>
+    <div id="content" class="result">
+      <div>
+        <div class="viewer bedgrid" id="viewer"><div class="loading">A carregar…</div></div>
+        <div class="downloads" id="downloads"></div>
+      </div>
+      <div class="stack">
+        <div class="card pad" id="photo-card" hidden>
+          <h3>Fotografia original</h3>
+          <a id="photo-link" target="_blank" rel="noopener"><img id="photo" alt="Fotografia original enviada pelo cliente" style="margin-top:1rem;max-height:280px;width:100%;object-fit:contain;border-radius:.75rem;border:1px solid var(--line)" /></a>
+        </div>
+        <a class="btn btn-wa" id="wa"><span class="wa-ic"></span> Falar sobre este modelo</a>
+      </div>
+    </div>
+    <p class="card pad muted" id="msg" hidden></p>
+  </main>
+  <script src="/whatsapp.js"></script>
+  <script>
+    (function () {
+      var id = new URLSearchParams(location.search).get("id") || "";
+      var ref = id.slice(0, 8).toUpperCase();
+      document.getElementById("ref").textContent = "Modelo 3D · Ref. " + ref;
+      var wa = document.getElementById("wa");
+      wa.href = AlvoWA.waLink("Olá! Tenho uma questão sobre o modelo 3D com a referência " + ref + ".");
+      wa.target = "_blank"; wa.rel = "noopener";
+      function msg(t) { document.getElementById("content").hidden = true; var m = document.getElementById("msg"); m.textContent = t; m.hidden = false; }
+      fetch("/api/status/" + encodeURIComponent(id)).then(function (r) { return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || "Modelo não encontrado."); return d; }); })
+        .then(function (g) {
+          if (!g.files.glb) return msg(g.status === "FAILED" ? "Este modelo não foi concluído." : "O modelo ainda está a ser preparado. Atualize a página dentro de alguns minutos.");
+          if (g.files.foto) { document.getElementById("photo").src = g.files.foto; document.getElementById("photo-link").href = g.files.foto; document.getElementById("photo-card").hidden = false; }
+          var d = document.getElementById("downloads");
+          d.innerHTML = '<span class="muted">Descarregar:</span>';
+          [["stl", "STL (impressão)"], ["glb", "GLB (3D)"]].forEach(function (f) { if (g.files[f[0]]) { var a = document.createElement("a"); a.href = g.files[f[0]] + "?download=1"; a.textContent = f[1]; d.appendChild(a); } });
+          var s = document.createElement("script"); s.type = "module";
+          s.src = "https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js";
+          s.onload = function () {
+            var v = document.getElementById("viewer"); v.innerHTML = "";
+            var mv = document.createElement("model-viewer");
+            mv.setAttribute("src", g.files.glb); if (g.files.preview) mv.setAttribute("poster", g.files.preview);
+            ["camera-controls", "auto-rotate", "ar"].forEach(function (a) { mv.setAttribute(a, ""); });
+            mv.setAttribute("touch-action", "pan-y"); mv.setAttribute("shadow-intensity", "1"); mv.setAttribute("alt", "Modelo 3D");
+            v.appendChild(mv);
+          };
+          document.head.appendChild(s);
+        })
+        .catch(function (e) { msg(e.message); });
+    })();
+  </script>
+</body>
+</html>

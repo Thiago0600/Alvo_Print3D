@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Impressão 3D em Évora e Portugal | Alvo Print 3D</title>
+  <meta name="description" content="Impressão 3D personalizada em Évora com entrega gratuita em Portugal continental. Envie uma fotografia, a inteligência artificial cria o modelo 3D e nós imprimimos a sua peça." />
+  <meta name="keywords" content="impressão 3D Portugal, impressão 3D Évora, peças personalizadas 3D, fabricação de peças 3D, impressão 3D industrial, produção de peças em grandes quantidades, criar modelo 3D através de fotografia" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <link rel="canonical" href="/" />
+  <link rel="icon" href="/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="Alvo Print 3D — Da sua ideia à realidade" />
+  <meta property="og:description" content="Transformamos fotografias em peças impressas em 3D. Entrega gratuita em Portugal continental." />
+  <meta property="og:image" content="/og-image.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Alvo Print 3D","telephone":"+351966381796","image":"/og-image.jpg","address":{"@type":"PostalAddress","addressLocality":"Évora","addressCountry":"PT"},"areaServed":{"@type":"Country","name":"Portugal"},"description":"Impressão 3D personalizada, protótipos, peças industriais e produção em escala."}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="header" id="topo">
+    <div class="wrap header-in">
+      <a href="#topo" class="brand" aria-label="Alvo Print 3D — início">
+        <img src="/brand/icon-dark.png" alt="" width="56" height="34" />
+        <span><b>ALVO <em>PRINT</em></b><small>IMPRESSÃO 3D</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#criar">Criar com IA</a>
+        <a href="#como">Como funciona</a>
+        <a href="#empresas">Empresas</a>
+        <a href="#entrega">Entrega</a>
+        <a href="#orcamento">Orçamento</a>
+        <a class="btn btn-primary nav-cta" href="#orcamento">Solicitar orçamento</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ HERÓI ============ -->
+    <section class="hero">
+      <div class="bedgrid fade-mask"></div>
+      <div class="wrap hero-in">
+        <div class="hero-text reveal">
+          <p class="tag">Impressão 3D · Évora · Portugal</p>
+          <h1>Da sua ideia<br />à <span class="o">realidade.</span></h1>
+          <p class="lead">Transformamos imagens em peças 3D. Envie uma fotografia, veja o modelo criado por inteligência artificial e receba a peça impressa em casa.</p>
+          <div class="cta-row">
+            <a href="#criar" class="btn btn-primary btn-lg">Criar a minha peça em 3D com IA</a>
+            <a href="#orcamento" class="btn btn-ghost btn-lg">Solicitar orçamento</a>
+          </div>
+          <ul class="checks">
+            <li>Entrega gratuita no continente</li>
+            <li>Peças únicas ou em série</li>
+            <li>Resposta pelo WhatsApp</li>
+          </ul>
+        </div>
+        <div class="printer" aria-hidden="true">
+          <div class="glow"></div>
+          <div class="gantry"><span class="rail"></span><span class="rail"></span></div>
+          <div class="head"><span class="block"></span><span class="nozzle"></span><span class="spark"></span></div>
+          <div class="part" id="part"></div>
+          <div class="bed"></div>
+          <p class="spec">LAYER 0.20 MM · PLA · 215 °C</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="wrap strip-in">
+        <span>Peças de qualquer tipo</span><span>Peças personalizadas</span><span>Reprodução a partir de fotografias</span><span>Protótipos</span><span>Peças industriais</span><span>Peças para automóveis</span><span>Peças decorativas</span><span>Peças funcionais e utilitárias</span>
+      </div>
+    </div>
+
+    <!-- ============ CRIADOR 3D COM IA ============ -->
+    <section class="section" id="criar">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="tag">Inteligência artificial</p>
+          <h2>Crie a sua peça em 3D com <span class="o">inteligência artificial</span></h2>
+          <p>Carregue uma fotografia, veja o modelo 3D em 360° e envie o pedido para o nosso WhatsApp, com o ficheiro STL pronto a imprimir.</p>
+        </div>
+
+        <!-- Passo 1: fotografia e dados -->
+        <form id="step-form" class="creator" novalidate>
+          <div class="card pad">
+            <p class="tag">1 · Fotografia</p>
+            <label for="photo" class="drop" id="drop">
+              <img id="preview" alt="Pré-visualização da fotografia" hidden />
+              <span class="drop-empty" id="drop-empty">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg>
+                <b>Carregar fotografia</b>
+                <small>Toque para tirar foto ou escolher da galeria · JPG, PNG, WebP</small>
+              </span>
+            </label>
+            <input id="photo" type="file" accept="image/jpeg,image/png,image/webp" class="sr-only" />
+            <ul class="hints">
+              <li>A peça bem visível e centrada, de preferência num fundo liso.</li>
+              <li>Boa iluminação e sem outros objetos à volta.</li>
+            </ul>
+          </div>
+          <div class="card pad stack">
+            <p class="tag">2 · Os seus dados</p>
+            <div>
+              <label class="label" for="f-desc">O que é a peça? (opcional)</label>
+              <textarea id="f-desc" class="field" rows="3" placeholder="Ex.: suporte de telemóvel para o carro; tampa de substituição…"></textarea>
+            </div>
+            <div class="grid2">
+              <div><label class="label" for="f-name">Nome *</label><input id="f-name" class="field" autocomplete="name" required /></div>
+              <div><label class="label" for="f-phone">Telefone (opcional)</label><input id="f-phone" class="field" inputmode="tel" autocomplete="tel" /></div>
+            </div>
+            <label class="consent"><input type="checkbox" id="f-consent" /> <span>Aceito que a fotografia seja processada por inteligência artificial (Meshy AI) para criar o modelo 3D, conforme a <a href="/privacidade.html">política de privacidade</a>.</span></label>
+            <p class="alert" id="form-error" role="alert" hidden></p>
+            <button type="submit" class="btn btn-primary btn-lg full" id="btn-generate">Criar modelo 3D</button>
+            <p class="muted small center">A criação demora normalmente alguns minutos.</p>
+          </div>
+        </form>
+
+        <!-- Passo 2: progresso -->
+        <div id="step-progress" class="card pad center narrow" hidden aria-live="polite">
+          <div class="ring">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" class="ring-bg"/><circle cx="50" cy="50" r="44" class="ring-fg" id="ring"/></svg>
+            <b id="pct">0%</b>
+          </div>
+          <h3 id="progress-title">A enviar a fotografia…</h3>
+          <p class="muted">Pode deixar esta página aberta. Se a fechar, guarde o endereço para voltar mais tarde.</p>
+          <img id="progress-photo" class="thumb" alt="" hidden />
+        </div>
+
+        <!-- Falha -->
+        <div id="step-failed" class="card pad center narrow" hidden>
+          <h3>Não foi possível criar o modelo</h3>
+          <p class="muted" id="failed-msg"></p>
+          <div class="cta-row center-row">
+            <button class="btn btn-primary" data-action="restart">Tentar com outra fotografia</button>
+            <a class="btn btn-wa" data-wa="Olá! Tentei criar um modelo 3D no site mas não funcionou. Posso enviar-vos a fotografia?" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- Passo 3: resultado e pedido -->
+        <div id="step-result" class="result" hidden>
+          <div>
+            <div class="viewer bedgrid" id="viewer"></div>
+            <div class="downloads" id="downloads"></div>
+          </div>
+          <div class="stack">
+            <div class="card pad">
+              <p class="tag">Modelo pronto</p>
+              <h3>Gosta do resultado?</h3>
+              <p class="muted small">Rode e amplie a peça. Antes de imprimir, a nossa equipa revê o modelo e ajusta medidas e encaixes consigo.</p>
+              <div class="stack" id="approve-box">
+                <button class="btn btn-primary btn-lg" id="btn-approve">Sim, quero esta peça</button>
+                <button class="btn btn-ghost" id="btn-regen">Gerar novamente</button>
+                <button class="link" data-action="restart">Começar com outra fotografia</button>
+              </div>
+              <p class="alert" id="result-error" role="alert" hidden></p>
+            </div>
+
+            <form class="card pad stack" id="order-form" hidden>
+              <div>
+                <p class="tag">Último passo</p>
+                <h3>Detalhes da encomenda</h3>
+                <p class="muted small">Se não souber algum campo, deixe em branco — ajudamos pelo WhatsApp.</p>
+              </div>
+              <div class="grid2">
+                <div><label class="label" for="o-dim">Dimensões pretendidas</label><input id="o-dim" class="field" placeholder="ex.: 10 × 5 × 3 cm" /></div>
+                <div><label class="label" for="o-mat">Material</label>
+                  <select id="o-mat" class="field">
+                    <option>Ainda não sei — aconselhem-me</option><option>PLA</option><option>PETG</option><option>ABS</option><option>ASA</option><option>TPU (flexível)</option><option>Nylon</option><option>Resina</option><option>Outro</option>
+                  </select></div>
+                <div><label class="label" for="o-color">Cor</label><input id="o-color" class="field" placeholder="ex.: preto, laranja…" /></div>
+                <div><label class="label" for="o-qty">Quantidade</label><input id="o-qty" class="field" inputmode="numeric" value="1" /></div>
+              </div>
+              <fieldset class="choices">
+                <legend class="label">Tipo de produção</legend>
+                <label><input type="radio" name="o-prod" value="Produção individual" checked /> Produção individual</label>
+                <label><input type="radio" name="o-prod" value="Produção em grandes quantidades" /> Grandes quantidades</label>
+              </fieldset>
+              <div><label class="label" for="o-notes">Observações</label><textarea id="o-notes" class="field" rows="3"></textarea></div>
+              <button type="submit" class="btn btn-wa btn-lg full"><span class="wa-ic"></span> SOLICITAR ESTA PEÇA NO WHATSAPP</button>
+              <p class="note" id="order-note" hidden>Abrimos o WhatsApp com a mensagem pronta — só precisa de carregar em <b>Enviar</b>. Se não abriu, <a id="order-fallback" target="_blank" rel="noopener">toque aqui</a>.</p>
+            </form>
+          </div>
+        </div>
+
+        <div id="unavailable" class="card pad center narrow" hidden>
+          <h3>A criação 3D com IA está temporariamente indisponível</h3>
+          <p class="muted">Envie-nos a fotografia da peça pelo WhatsApp e preparamos o modelo por si.</p>
+          <a class="btn btn-wa" data-wa="Olá! Gostaria de criar uma peça 3D a partir de uma fotografia." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="section" id="como">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="tag">Como funciona</p>
+          <h2>Uma fotografia chega para começar.</h2>
+          <p>Não precisa de saber nada de impressão 3D. Nós tratamos da parte técnica.</p>
+        </div>
+        <ol class="steps">
+          <li class="card pad"><div class="art art-photo"></div><span class="num">01</span><h3>Envie uma fotografia</h3><p>Da peça que quer reproduzir ou de uma imagem de referência.</p></li>
+          <li class="card pad"><div class="art art-cube"></div><span class="num">02</span><h3>A IA cria o modelo 3D</h3><p>Em poucos minutos vê a peça em 3D e observa-a em 360°.</p></li>
+          <li class="card pad"><div class="art art-layers"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="num">03</span><h3>Imprimimos camada a camada</h3><p>Afinamos o modelo, escolhemos o material certo e produzimos.</p></li>
+          <li class="card pad"><div class="art art-truck"></div><span class="num">04</span><h3>Entregamos em sua casa</h3><p>Envio gratuito para todo o Portugal continental.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ VANTAGENS ============ -->
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-head"><p class="tag">Vantagens</p><h2>Porquê a Alvo Print 3D</h2></div>
+        <div class="cards4">
+          <div class="card pad"><span class="num">01</span><h3>Produção personalizada</h3><p>Dimensões, material, cor e acabamento pensados para a função da peça.</p></div>
+          <div class="card pad"><span class="num">02</span><h3>Grandes quantidades</h3><p>Da unidade única a séries de produção, com qualidade consistente.</p></div>
+          <div class="card pad"><span class="num">03</span><h3>Entrega gratuita</h3><p>Enviamos sem custos para todo o Portugal continental.</p></div>
+          <div class="card pad"><span class="num">04</span><h3>Fale com quem produz</h3><p>Atendimento direto pelo WhatsApp, do pedido à entrega.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EMPRESAS + ENTREGA ============ -->
+    <section class="section">
+      <div class="wrap two">
+        <div class="card pad-lg" id="empresas">
+          <p class="tag">Para empresas</p>
+          <h2 class="h2s">Produção em grandes quantidades</h2>
+          <ul class="list">
+            <li>Produção em escala</li><li>Fabricação personalizada</li><li>Prototipagem</li><li>Desenvolvimento de peças</li><li>Soluções para manutenção industrial</li><li>Parcerias comerciais</li>
+          </ul>
+          <a class="btn btn-primary" href="#orcamento" data-empresa>Solicitar orçamento empresarial</a>
+        </div>
+        <div class="card pad-lg map-card" id="entrega">
+          <svg class="pt-map" viewBox="0 0 100 200" aria-hidden="true">
+            <path d="M38 6 L62 4 L70 14 L66 30 L72 44 L64 58 L70 76 L66 96 L72 118 L68 142 L74 160 L66 178 L44 184 L34 176 L38 158 L30 140 L34 118 L26 98 L32 78 L24 58 L30 38 L26 20 Z" />
+            <circle cx="58" cy="128" r="3.5" class="dot" /><circle cx="58" cy="128" r="8" class="pulse" />
+          </svg>
+          <p class="tag">Entrega e localização</p>
+          <h2 class="h2s">Estamos em Évora e entregamos gratuitamente em Portugal continental.</h2>
+          <p class="muted">Açores e Madeira: condições de envio confirmadas caso a caso pelo WhatsApp. O prazo de cada encomenda é sempre confirmado antes de avançarmos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ORÇAMENTO ============ -->
+    <section class="section" id="orcamento">
+      <div class="wrap narrow-wrap">
+        <div class="sec-head"><p class="tag">Orçamento</p><h2>Solicitar orçamento</h2><p>Para peças a partir de desenho, ficheiro 3D ou apenas uma ideia. As fotografias ou ficheiros podem ser enviados na conversa do WhatsApp.</p></div>
+        <form class="card pad-lg stack" id="quote-form">
+          <fieldset class="choices">
+            <legend class="label">Tipo de produção</legend>
+            <label><input type="radio" name="q-prod" value="Produção individual" checked /> Produção individual</label>
+            <label><input type="radio" name="q-prod" value="Produção em grandes quantidades" id="q-prod-big" /> Grandes quantidades</label>
+          </fieldset>
+          <div class="grid2">
+            <div><label class="label" for="q-name">Nome *</label><input id="q-name" class="field" required autocomplete="name" /></div>
+            <div><label class="label" for="q-company">Empresa (opcional)</label><input id="q-company" class="field" autocomplete="organization" /></div>
+            <div><label class="label" for="q-type">Tipo de peça *</label><input id="q-type" class="field" required placeholder="ex.: suporte, engrenagem, protótipo…" /></div>
+            <div><label class="label" for="q-dim">Dimensões aproximadas</label><input id="q-dim" class="field" /></div>
+            <div><label class="label" for="q-mat">Material</label><input id="q-mat" class="field" placeholder="se souber" /></div>
+            <div><label class="label" for="q-color">Cor</label><input id="q-color" class="field" /></div>
+            <div><label class="label" for="q-qty">Quantidade</label><input id="q-qty" class="field" inputmode="numeric" /></div>
+            <div><label class="label" for="q-deadline">Prazo pretendido</label><input id="q-deadline" class="field" /></div>
+          </div>
+          <div><label class="label" for="q-desc">Descrição</label><textarea id="q-desc" class="field" rows="4"></textarea></div>
+          <button class="btn btn-wa btn-lg full" type="submit"><span class="wa-ic"></span> Enviar pedido pelo WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer layers">
+    <div class="wrap foot-in">
+      <div><img src="/brand/logo-dark.png" alt="Alvo Print 3D" width="150" height="145" loading="lazy" /><p class="muted small">Impressão 3D personalizada em Évora. Entrega gratuita em Portugal continental.</p></div>
+      <div><p class="tag">Contacto</p><a class="big-link" data-wa="Olá Alvo Print 3D!" target="_blank" rel="noopener">+351 966 381 796</a><p class="muted small">WhatsApp · Évora, Portugal</p></div>
+      <div><p class="tag">Informação</p><a href="/privacidade.html">Política de privacidade</a><br /><a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener">Livro de Reclamações</a></div>
+    </div>
+    <p class="wrap copy">© <span id="year"></span> Alvo Print 3D. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- ============ ASSISTENTE "FILO" ============ -->
+  <div class="bot" id="bot">
+    <div class="bot-panel" id="bot-panel" role="dialog" aria-label="Assistente virtual Filo" hidden>
+      <div class="bot-head"><span class="bot-face small" aria-hidden="true"></span><div><b>Filo</b><small id="bot-status">Assistente da Alvo Print 3D · online</small></div><button id="bot-close" aria-label="Fechar">✕</button></div>
+      <div class="bot-msgs" id="bot-msgs" aria-live="polite"></div>
+      <div class="bot-chips" id="bot-chips"></div>
+      <form class="bot-input" id="bot-form"><input id="bot-text" maxlength="400" placeholder="Escreva a sua pergunta…" aria-label="Mensagem" /><button class="btn btn-primary" aria-label="Enviar">➤</button></form>
+    </div>
+    <button class="bot-bubble" id="bot-bubble" hidden>Olá! Precisa de ajuda com a sua peça? 👋</button>
+    <button class="bot-btn" id="bot-btn" aria-label="Abrir assistente virtual" aria-expanded="false"><span class="bot-face" aria-hidden="true"></span></button>
+  </div>
+
+  <script src="/whatsapp.js"></script>
+  <script src="/assistant.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
